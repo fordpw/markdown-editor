@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Editor</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+</head>
+<body>
+    <div class="app">
+        <div class="toolbar">
+            <div class="toolbar-section">
+                <button id="newBtn" class="toolbar-btn" title="New File (Ctrl+N)">📄</button>
+                <button id="openBtn" class="toolbar-btn" title="Open File (Ctrl+O)">📁</button>
+                <button id="saveBtn" class="toolbar-btn" title="Save File (Ctrl+S)">💾</button>
+            </div>
+            
+            <div class="toolbar-section">
+                <button id="togglePreviewBtn" class="toolbar-btn" title="Toggle Preview (Ctrl+P)">👁️</button>
+                <button id="boldBtn" class="toolbar-btn" title="Bold">B</button>
+                <button id="italicBtn" class="toolbar-btn" title="Italic">I</button>
+                <button id="headerBtn" class="toolbar-btn" title="Header">H</button>
+                <button id="linkBtn" class="toolbar-btn" title="Link">🔗</button>
+                <button id="codeBtn" class="toolbar-btn" title="Code">⟨/⟩</button>
+            </div>
+            
+            <div class="toolbar-section">
+                <span id="statusBar" class="status">Ready</span>
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="editor-container" id="editorContainer">
+                <div class="editor-wrapper">
+                    <textarea id="editor" placeholder="Start typing your markdown here..."></textarea>
+                </div>
+            </div>
+            
+            <div class="splitter" id="splitter"></div>
+            
+            <div class="preview-container" id="previewContainer">
+                <div class="preview-wrapper">
+                    <div id="preview" class="preview-content">
+                        <div class="preview-placeholder">
+                            <h2>Preview</h2>
+                            <p>Your rendered markdown will appear here...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.2/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="renderer.js"></script>
+</body>
+</html>
